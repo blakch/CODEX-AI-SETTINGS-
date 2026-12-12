@@ -1,0 +1,13 @@
+# Credentials and local Codex runtime data
+auth.json
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+sessions/
+archived_sessions/
+logs/
+log/
+history.jsonl
+*.sqlite*
